@@ -1,4 +1,7 @@
-##Update (20th December)
+**Update (21st December)**
+Version 1.5.0 has just been released. It supports any kind of iterable object but only for API function `rAll` the others doesn't support anykind of Iterable objects yet. I will keep in version 1.5 meanwhile I complete the implementation for the other API functions releasing minor version numbers (1.5.x) until the Iterable can be used by all of the api calls.
+
+**Update (20th December)**
 I have just finished the first implementation for anykind of iterable object, not just the builtins iterables (set, array, string etc)
 
 # Release 1.5 (16th December 2015)
