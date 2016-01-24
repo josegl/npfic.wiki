@@ -1,7 +1,7 @@
 ___
 #### 24th January 2016.
-_2.0.0 Release in active development, and new wiki._
-___
+>2.0.0 Release in active development, and new wiki.
+
 After the 1.5.0 release I was thinking that npfic internal algorithms were too complex to achieve what npfic was designed to. So I started to read and study further about functional programming paradigm. 
 
 After some research and study, I was able to rewrite the npc code 100% following the functional paradigm. I was so impressed with the result, that I decided to follow 100% the SuckLess philosophy as well. The result was a code base reduction near to 60%. 
