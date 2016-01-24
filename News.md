@@ -1,6 +1,6 @@
 ___
 #### 24th January 2016.
->2.0.0 Release in active development, and new wiki.
+>>2.0.0 Release in active development, and new wiki.
 
 After the 1.5.0 release I was thinking that npfic internal algorithms were too complex to achieve what npfic was designed to. So I started to read and study further about functional programming paradigm. 
 
