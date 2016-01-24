@@ -2,6 +2,7 @@
 ___
 #### `rAll(set, fn)`
 >**Deprecation note** In next 2.0.0 release, this function will have another specification.
+
 **Definition:** Apply the function `fn` to all items of `set`, where `set` is an iterable
 structure like an array. It returns a Promise.
 
