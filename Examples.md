@@ -1,5 +1,5 @@
 ## 1.5.0
-In all the examples we will do the same, but achieving it in different ways, rAll will run all process at once, rES will run all process waiting to process each one n seconds, and rLimit will process n elements at once each time. 
+In all the examples we will do the same, but achieving it in different ways, `rAll` will run all process at once, `rES` will run all process waiting to process each one in n seconds, and `rLimit` will process n elements at once each time. 
 
 This is the process to be applied to each item:
 ```javascript
