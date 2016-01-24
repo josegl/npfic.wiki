@@ -1,7 +1,7 @@
 ## 1.5.0
 ___
 #### `rAll(set, fn)`
-**Deprecated, in next 2.0.0 release, this function will have another specification**.<br/>
+>**Deprecation note** In next 2.0.0 release, this function will have another specification.
 **Definition:** Apply the function `fn` to all items of `set`, where `set` is an iterable
 structure like an array. It returns a Promise.
 
