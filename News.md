@@ -17,15 +17,19 @@ Although v2.0.0. is not finished yet, I've a plan to design and implement a real
 When all the queue has been processed, then the function resolves a promise.
 All news will be published here as was said above. 
 ___
+
 ####21st December 2015.
 > _1.5.0 Release just launched._
+
 Version 1.5.0 has just been released. It supports any kind of iterable object but only for API function `rAll` the others doesn't support anykind of Iterable objects yet. I will keep in version 1.5 meanwhile I complete the implementation for the other API functions releasing minor version numbers (1.5.x) until the Iterable can be used by all of the api calls.
 ___
+
 #### 20th December 2015
 > _Exicintg news._
 
 I have just finished the first implementation for anykind of iterable object, not just the builtins iterables (set, array, string etc)
 ___
+
 #### 16th December 2015
 > _Information about the 1.5 release._
 
