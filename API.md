@@ -27,6 +27,10 @@ structure index to be process. 0 if no present when the function is called.
 
 ***
 ### `rLimit(set, fn, l, [i])`
+```
+**Deprecation note**
+In next 2.0.0 release this function will have another specification, or even won't exist at all. But an alternative will be available. When 2.0.0 release will be launched, check the new API version documentation (will be available at time).
+```
 **Definition:** Apply the function `fn` to all items of `set`, where `set` is an iterable, and
 apply to `l` items each time, when the `l` items have finished, it starts the following `l` items until all items have been processed. It retuns a Promise
 
