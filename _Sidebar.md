@@ -1,3 +1,5 @@
 # Index
-* New
-* Manuals
+* News
+* Motivation
+* API
+* Examples
