@@ -44,7 +44,7 @@ function processItem (item) {
   });
 }
 ```
-* ### <a name="rAll"></a>`rAll`
+### * <a name="rAll"></a>`rAll`
 ```javascript
 function main(){
   let a = [1,2,3,4,5,6,7,8,9,10];
