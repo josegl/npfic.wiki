@@ -1,2 +1,2 @@
-1.News
-2.Manuals
+* New
+* Manuals
