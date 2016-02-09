@@ -49,7 +49,7 @@ single item. It must return a promise, or a _thenable_ object.
 
 **Why that function name?** Because it's the resolution of promises in sequence. 
 ___
-
+___
 ## 1.5.0 <a name='v150'></a> 
 ___
 #### `rAll(set, fn)`
