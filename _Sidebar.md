@@ -3,4 +3,5 @@
 * [News](https://github.com/josegl/npfic/wiki/News)
 * [Motivation](https://github.com/josegl/npfic/wiki/Motivation)
 * [API](https://github.com/josegl/npfic/wiki/API)
+    * [v2.0.0](https://github.com/josegl/npfic/wiki/API#v200)
 * [Examples](https://github.com/josegl/npfic/wiki/Examples)
