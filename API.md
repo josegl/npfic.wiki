@@ -1,6 +1,6 @@
 ## 2.0.0 <a name='v200'></a> 
 ___
-#### `rAll(fn)(set)
+#### `rAll(fn)(set)`
 
 **Definition:** Apply the function `fn` to all items of `set`, where `set` is an array. It returns a Promise.
 
