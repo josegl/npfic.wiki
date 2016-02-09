@@ -2,7 +2,7 @@
 ___
 #### `rAll(fn)(set)`
 
-**Definition:** Apply the function `fn` to all items of `set`, where `set` is an array. It returns a Promise.
+**Definition:** Apply the function `fn` to all items of `set`, where `set` is an array. This function runs `fn` to all items of `set` _at the same time_ (in fact, it launches all the functions in a very fast sequence), and waits to all the functions to be finished. It returns a Promise.
 
 **`fn` specification:** `fn` must be an abstraction of the whole asynchronous process to be applied to a
 single item. It must return a promise, or a _thenable_ object.
@@ -27,7 +27,7 @@ each second.
 >**rLimit new implementation**
 >rLimit had no sense because it didn't limited anything at all.
 
-**Definition:** Apply the function `fn` to all items of `set`, where `set` is an array. This function applies `fn` to `rAll`, and makes a sequence by subsets of length `l`. 
+**Definition:** Apply the function `fn` to all items of `set`, where `set` is an array. This function applies `fn` to `rAll`, and makes a sequence by subsets of length `l`. Summary: It divides the `set` in subsets of length `l`, then applies `rAll` to each subset, all `rAll` calls are made in sequence. This means that a subset will not be processed until the previous subset has finished.
 
 **`fn` specification:** `fn` must be an abstraction of the whole asynchronous process to be applied to a
 single item. It must return a promise, or a _thenable_ object.
