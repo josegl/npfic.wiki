@@ -1,4 +1,4 @@
-## 1.5.0
+<a name='v150'></a>## 1.5.0
 ___
 #### `rAll(set, fn)`
 >**Deprecation note** In next 2.0.0 release, this function will have another specification.
